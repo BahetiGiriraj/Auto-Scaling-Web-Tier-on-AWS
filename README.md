@@ -30,7 +30,7 @@ Take a small online shop or a college event site that runs on a single EC2 insta
 
 ## Architecture
 
-![Architecture diagram: users, Application Load Balancer, target group, Auto Scaling Group with EC2 instances, CloudWatch scaling](architecture/AutoScaling.drawio.png)
+![Architecture diagram: users, Application Load Balancer, target group, Auto Scaling Group with EC2 instances, CloudWatch scaling](docs/images/AutoScaling.drawio.png)
 
 Users reach the load balancer, which forwards each request to a healthy instance registered in the target group. The Auto Scaling Group owns the instances. CloudWatch watches their average CPU, and the scaling policy changes the instance count to hold it near 50%. The launch template means every new instance comes up the same way.
 
